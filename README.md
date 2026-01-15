@@ -8,8 +8,15 @@ The goal is to predict whether a passenger was Transported (True/False) based on
 - Output: SUBMISSION.csv for Kaggle submission
 
 > Note: This project is for educational/portfolio purposes.
-
 ---
+
+## Results
+- Kaggle Public Score: 0.79214 
+  (Submission file: `SUBMISSION.csv`)
+
+  
+---
+
 
 ## Dataset
 
